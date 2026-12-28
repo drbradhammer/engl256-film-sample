@@ -32,13 +32,13 @@ Title: Resume
 - Shadowed the director and audio operator of a student TV newscast, 2 broadcasts, 6 hours, Feb 2027
 
 ## Film Credits
-- “Fine, Really” (Dialogue DV, 2027), editor and sound designer. Cut 52 minutes of footage to 5; built the kettle sound from 3 recordings.
+- “Fine, Really” (Dialogue DV, 2027), editor and sound designer. Cut 52 minutes of footage to 5; built the Bell Tower thread from 3 recordings.
 - “Night Shift” (documentary, 2027), interviewer and editor. Turned 3 hours about a library custodian into a 5-minute portrait.
 - “Smile” (5-second film, 2027), director. Ran 22 takes to get one change of expression.
 - “Good News” (photo essay, 2027), photographer. Told a job rejection in 12 pictures.
 
 ## Screenwriting and Publications
-- “The Kettle,” 7-page short script, 4 drafts, 2027
+- “Six O’Clock,” 7-page short script, 4 drafts, 2027
 
 ## Screenings and Festivals
 - “Fine, Really,” English 256 Film Festival, Apr 2027
@@ -83,4 +83,4 @@ Title: Resume
 - jordanreyes.example.com · YouTube: Jordan Reyes Films · LinkedIn: jordan-reyes-sample
 
 ## Personal
-- Has recorded more than 30 kettles and can tell several apart by sound.
+- Has recorded the Bell Tower from more than 30 spots on campus and can tell several apart by ear.

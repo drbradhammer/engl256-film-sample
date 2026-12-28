@@ -1,7 +1,7 @@
 Title: Gimghoul or Nothing
 Genre: Mystery drama by past ENGL 256 students
 Card: A lonely first-year goes looking for the secret society in the castle behind campus.
-Poster: images/poster-gimghoul.jpg
+Poster: images/poster-gimghoul-2.jpg
 Video: none
 
 ## Logline

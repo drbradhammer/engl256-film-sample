@@ -1,50 +1,50 @@
 Title: Fine, Really
 Genre: Dialogue DV (a made-up example of a finished film page)
-Card: She finds the eviction notice four hours before her roommate’s big audition, and hides it.
-Poster: images/poster-fine-really.jpg
+Card: He thinks a hooded stranger is following him. His best friend knows who it is, and has promised not to say until six.
+Poster: images/poster-fine-really-2.jpg
 Video: none
 
 ## Logline
-Ana finds an eviction notice on the door and has to decide whether to tell her roommate before the audition he has worked toward all year.
+When a student turns detective to unmask the hooded figure trailing him across campus, his friend with the camera must decide whether to admit that she already knows it is his brother.
 
 ## Synopsis
-Theo’s audition is at six. At two, Ana comes home to a red notice taped to the door. She folds it into her back pocket and puts the kettle on. Theo wants to practice his lines, and the landlord will not stop calling. Ana says everything is fine, then has to keep saying it. The scene Theo is practicing is about a friend who will not tell the truth, and he starts to notice.
+Theo has not answered a call from home in three weeks. Now he is sure someone is following him, so he puts on his late father’s trench coat and asks Ana to film the investigation. Ana knows the man in the hood is Eli, Theo’s older brother, sent by their mother to make sure he is all right. Eli asked her to keep Theo on campus until their mother arrives at six. Ana says everything is fine and keeps filming, while Theo builds a case that grows darker with every chime of the Bell Tower.
 
 ## Conflict and character
-Outside, the problem is time: the audition and the landlord. Inside, Ana believes that protecting Theo means deciding things for him. At the start she manages him. At the end she hands him the notice and admits she cannot fix it alone.
+Outside, the problem is the mystery and the clock. Inside, Theo would rather be hunted by a stranger than admit that he misses his family, and Ana believes that protecting him means deciding for him. At the start she follows him with the camera. At the end she lowers it and tells him the truth.
 
 ## What to watch and listen for
-- 0:41: Ana says “fine” for the first time, and the kettle starts to hiss behind her.
-- 1:55: She turns her back to us, so we watch Theo believe her.
-- 3:10: Theo’s script and the notice lie side by side on the table. We see it before he does.
+- 0:41: the Bell Tower chimes, and Ana says “fine” for the first time.
+- 1:55: Ana zooms past Theo to the hooded figure, and he does not notice. Now we know more than he does.
+- 3:10: her own footage shows her waving to the stranger. Theo plays it back.
 
 ## Director’s notes
-We wanted the audience to like Ana and still be annoyed with her. The question is when helping someone turns into controlling them. Theo leaves for the audition knowing the truth, and we never show how it goes.
+We wanted the audience to like Ana and still be annoyed with her. The question is when looking after someone turns into managing them. The tower strikes six as Theo walks toward his brother, and we cut before either one speaks.
 
 ## Behind the scenes
-Our refrigerator ruined the dialogue. We recorded the lines again in a quiet study room and built the kettle sound from three recordings. My first cut had a speech explaining why Ana lied. I removed six lines, and classmates understood her better without them.
+The night footage was nearly black. We moved the chase to the brick path under the lamps and shot just after sunset. My first cut had a speech explaining who Eli was. I removed six lines, and classmates understood the brothers better without them.
 
 ## Production diary
 **March 16: the idea**
-Our first pitch was about a failed exam. The director said nothing forced anyone to act that day, so we swapped it for an eviction notice and an audition at six.
+Our first pitch was a plain mystery about a stolen bike. The director said nothing made it matter, so we gave the stranger a family and the story a deadline at six.
 
 **March 18: storyboard**
-We drew 24 shots and could not fit them in one afternoon. We cut to 15 by keeping the camera in the kitchen.
+We drew 24 shots across five places. We cut to 15 and stayed on one path, with the tower always behind Theo.
 
 **March 20: the shoot**
-The refrigerator buzzed under every line, and unplugging it helped less than we hoped. We kept shooting for the pictures and planned to record the voices again.
+The sun set faster than our plan. We lost two shots and learned to film the wide ones first.
 
 **March 23: first cut**
-It ran seven minutes. Classmates understood the lie but did not believe Theo would miss the notice, so we added the shot of Ana folding it into her pocket.
+It ran seven minutes. Classmates guessed the brother too early, so we took out the shot of his face.
 
 **March 26: sound**
-We recorded the lines again and built the kettle from three sounds. Matching new voices to moving mouths took me most of the evening.
+We recorded the tower from three spots and built the chimes from them. Matching our new dialogue to moving mouths took most of the evening.
 
 **March 29: final cut**
 Five minutes. I removed Ana’s speech about why she lied an hour before we turned it in.
 
 ## My role
-Editor and sound designer. Using the kettle as the thread (a sound that keeps coming back and stands for the problem) was my idea.
+Editor and sound designer. Using the Bell Tower as the thread (a sound that keeps coming back and stands for the problem) was my idea.
 
 ## Cast and crew
 - A made-up crew of five: director, writer, camera and two actors

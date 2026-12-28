@@ -1,8 +1,8 @@
 Title: About
 
-![Lillian and Kat interview, shown as a video player](images/interview-4.jpg)
+![Lillian and Kat interview, shown as a video player](images/player-lillian-kat.jpg)
 
-![William interview, shown as a video player](images/interview-5.jpg)
+![William interview, shown as a video player](images/player-william.jpg)
 
 *Past ENGL 256 students. These are pictures made to look like players. On your own site, paste a YouTube link on a line by itself and a real player appears.*
 
@@ -29,7 +29,7 @@ Lighting. My night scenes look muddy. I now test one lamp at a time the day befo
 ## Two quotes I work by
 “For me, the movies are like a machine that generates empathy.” ([Roger Ebert, critic](https://www.rogerebert.com/empathy/video-roger-ebert-on-empathy)). This is why I do not write villains. In “Fine, Really” you have to understand Ana before you can be angry with her.
 
-An ideal cut “is true to the emotion of the moment.” ([Walter Murch, editor](https://cloud.wikis.utexas.edu/wiki/spaces/rtf318/pages/80022510/Murch+s+Rule+of+Six)). In my best take of Ana the kettle jumps a few inches between shots. I kept it, because her face was right.
+An ideal cut “is true to the emotion of the moment.” ([Walter Murch, editor](https://cloud.wikis.utexas.edu/wiki/spaces/rtf318/pages/80022510/Murch+s+Rule+of+Six)). In my best take of Ana the camera strap jumps from one shoulder to the other between shots. I kept it, because her face was right.
 
 ## Outside film
 I work weekend shifts at a coffee counter, a good place to hear people be polite and mean something else. A regular once told me three times that the wrong drink was no problem at all. I have used that rhythm in two scripts. The job has also taught me to watch hands, which usually give a person away before anything they say.
