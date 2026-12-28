@@ -1,5 +1,5 @@
-Headline: I make short dramas about the lies kind people tell, and I cut on sound so you hear the lie before you see it.
-Subline: English 256: Crafting the Dramatic Film · UNC-Chapel Hill · Editor
-Poster: images/poster-setting-things-straight.jpg
-FilmTitle: Setting Things Straight
+Headline: I make short films about small lies between people who care about each other. I edit so you hear that something is wrong before you see it.
+Subline: English 256: Crafting the Dramatic Film · UNC-Chapel Hill · Editor and sound designer
+Poster: images/poster-fine-really.jpg
+FilmTitle: Fine, Really
 Featured: films/fine-really

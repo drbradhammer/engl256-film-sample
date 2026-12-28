@@ -1,32 +1,36 @@
 Title: About
 
-## The short version
-Jordan Reyes is a filmmaker in English 256: Crafting the Dramatic Film at UNC-Chapel Hill. Reyes makes short dramas about the lies people tell to protect each other, and works mainly as an editor and sound designer.
+![Two past ENGL 256 students laughing during an interview](images/interview-4.jpg) ![A past ENGL 256 student being interviewed](images/interview-5.jpg)
 
-## How I got here
-Recutting a two-minute scene, I moved one sound four seconds earlier and a joke became a threat. Nothing in the picture had changed. I have edited with my ears first ever since.
+*Photos: past ENGL 256 students. On your own site, use pictures of you and your crew.*
 
-## How I watch a film now
-I cannot stop hearing threads. A song or an object returns, and I start keeping count, because it is usually telling me how the film will end.
+## In a few lines
+Jordan Reyes is a filmmaker at UNC-Chapel Hill. Reyes makes short dramas about people who lie to protect each other. On a crew, Reyes edits and designs sound.
 
-## How I work in a crew
-I cut and mix, and I keep the schedule. When a shoot lost its only take of clean dialogue, I rebuilt the scene around reaction shots and room tone. When we disagree, I cut both versions and let the group watch.
+## What got me into this
+In a practice exercise I moved the sound of a door four seconds earlier, so it played while a character was still telling a joke. The joke turned into a threat. I had not touched the picture. I replayed it about twenty times. Until then I had thought of sound as something added at the end to make a film clean. Now I plan the sounds before the shots, and I keep a list of the ones I hear during the day that I might use.
 
-## What I am still learning
-Lighting. My night scenes are muddy, so I am testing one practical lamp at a time before each shoot.
+## How I watch movies now
+I count threads. When a song or an object shows up a second time, I start waiting for the third, because it usually tells me where the film is going. It has ruined a few surprises for my friends. It has also made me slower: I rewatch opening scenes to see what was planted there, because a good film often shows you its ending in the first five minutes and you only notice the second time.
 
-## Films that shaped me
-- *Lady Bird* (2017), Greta Gerwig: love can sound like an argument.
-- *Uncut Gems* (2019), Josh and Benny Safdie: closeness creates dread.
-- *A Quiet Place* (2018), John Krasinski: silence can carry a plot.
+## How I work with a crew
+I edit, mix sound and keep the schedule. On one shoot our only clean recording of a key line was ruined, so I rebuilt the moment around the other actor listening. When we disagree about a cut, I make both versions and we watch them. The person who loses the argument picks which scene we show first to classmates, so nobody has to pretend to agree. I also ask actors to say what they think the scene is about before we shoot. Twice their answer was better than what was on the page, and we changed the script that afternoon.
 
-## Two lines I work by
-“For me, the movies are like a machine that generates empathy.” ([Roger Ebert, critic](https://www.rogerebert.com/empathy/video-roger-ebert-on-empathy)). This is why I refuse villains. In *Fine, Really* the audience has to understand Ana well enough to be angry with her.
+## What I am still bad at
+Lighting. My night scenes look muddy. I now test one lamp at a time the day before a shoot. I also talk too much on set. When a take goes wrong I explain the whole theory of the scene, and the actors glaze over. I am practicing giving one direction at a time, with a verb: stall, hide, plead.
 
-An ideal cut “is true to the emotion of the moment.” ([Walter Murch, editor](https://cloud.wikis.utexas.edu/wiki/spaces/rtf318/pages/80022510/Murch+s+Rule+of+Six)). Murch ranks emotion above continuity. When my best take of Ana had a jump in the kettle’s position, I kept it, because her face was right.
+## Three films I learned from
+- “Lady Bird” (2017), Greta Gerwig: love can sound like an argument.
+- “Uncut Gems” (2019), Josh and Benny Safdie: standing close to a bad decision is frightening.
+- “A Quiet Place” (2018), John Krasinski: a film can make you afraid of a floorboard.
 
-## Beyond film
-I work weekend shifts at a coffee counter, which is the best place I know to overhear people being polite and meaning something else.
+## Two quotes I work by
+“For me, the movies are like a machine that generates empathy.” ([Roger Ebert, critic](https://www.rogerebert.com/empathy/video-roger-ebert-on-empathy)). This is why I do not write villains. In “Fine, Really” you have to understand Ana before you can be angry with her.
+
+An ideal cut “is true to the emotion of the moment.” ([Walter Murch, editor](https://cloud.wikis.utexas.edu/wiki/spaces/rtf318/pages/80022510/Murch+s+Rule+of+Six)). In my best take of Ana the kettle jumps a few inches between shots. I kept it, because her face was right.
+
+## Outside film
+I work weekend shifts at a coffee counter, a good place to hear people be polite and mean something else. A regular once told me three times that the wrong drink was no problem at all. I have used that rhythm in two scripts. The job has also taught me to watch hands, which usually give a person away before anything they say.
 
 ## My Story
-> The 2-minute “about me” film plays here, with its own score and narration.
+> The 2-minute “about me” film plays here, with its own music and voice.

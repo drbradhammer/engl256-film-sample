@@ -1,2 +1,2 @@
 Name: Jordan Reyes, Filmmaker
-Notice: SAMPLE SITE. Jordan Reyes is made up. Posters, films and interview stills are by and of past ENGL 256 students; the write-ups were written for this sample.
+Notice: SAMPLE SITE. Jordan Reyes is made up, and so is everything written as Jordan. The photos, and the three films marked as past student work, are real ENGL 256 students’.

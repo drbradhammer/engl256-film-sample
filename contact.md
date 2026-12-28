@@ -1,4 +1,5 @@
 Title: Contact
 
 - Email: jreyes@example.com
-- LinkedIn and YouTube links go here
+- LinkedIn: jordan-reyes-sample
+- YouTube: Jordan Reyes Films
