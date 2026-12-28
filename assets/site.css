@@ -1,0 +1,28 @@
+:root{--bg:#10131f;--card:#1a2033;--ink:#eef0f7;--soft:#aab0c6;--gold:#e0a526;--teal:#43c2c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:600 18px/1.55 'Josefin Slab',Georgia,serif}
+a{color:var(--teal)}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:14px 5vw;border-bottom:1px solid #2b324a}
+#name{font-size:22px;color:var(--ink);text-decoration:none;font-weight:700}
+nav a{margin-left:20px;color:var(--soft);text-decoration:none;white-space:nowrap}
+nav a[aria-current]{color:var(--gold);border-bottom:2px solid var(--gold)}
+main{max-width:1000px;margin:0 auto;padding:28px 5vw}
+h1{font-size:40px;line-height:1.15;margin:0 0 12px}h2{color:var(--gold);font-size:23px;margin:24px 0 6px}
+img{max-width:100%;border-radius:4px}
+.hero{display:flex;gap:40px;align-items:center}.hero>div{flex:1}.hero .poster{flex:0 0 46%}
+.sub{color:var(--gold);letter-spacing:.06em}
+.btn{display:inline-block;margin:8px 12px 0 0;padding:9px 18px;border:2px solid var(--gold);border-radius:4px;text-decoration:none;color:var(--ink)}
+.btn.main{background:var(--gold);color:#14182a}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+nav{display:flex;flex-wrap:wrap;row-gap:4px}code{font-size:14px;color:var(--gold)}.blurb{font-size:15px;color:var(--soft);margin-top:0}.hint{border-left:3px solid var(--teal);background:#152236;color:var(--soft);padding:8px 14px;margin:8px 0;font-size:15px}
+.card{background:var(--card);padding:10px;text-decoration:none;color:var(--ink);border-radius:6px}
+.card img,.card .ph{width:100%;height:230px;object-fit:contain}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;min-height:230px;background:linear-gradient(160deg,#a8432a,#1b2a4a 75%);border:2px solid var(--gold);border-radius:4px;font-size:22px}
+.film{display:flex;gap:30px;flex-wrap:wrap}.film .poster{flex:0 0 280px}.film>.text{flex:1;min-width:280px}
+.video{aspect-ratio:16/9;width:100%;border:0;margin:12px 0}
+.todo{background:#4a3a10;color:#ffd977;padding:0 3px;border-radius:2px}
+.empty{border:2px dashed #555f80;color:var(--soft);padding:22px;text-align:center;margin:12px 0}
+main p img{display:inline-block;max-width:310px;margin:0 8px 8px 0;vertical-align:top}
+#note:not(:empty){background:var(--gold);color:#14182a;padding:7px 5vw;text-align:center;font-size:15px}
+footer{color:var(--soft);font-size:14px;text-align:center;padding:24px}
+@media (max-width:700px){.hero{flex-direction:column}.hero .poster{flex:none;max-width:320px}nav a{margin:0 14px 0 0}h1{font-size:30px}}
