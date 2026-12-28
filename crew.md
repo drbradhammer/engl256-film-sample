@@ -1,8 +1,10 @@
 Title: Crew interviews
 
+![A past ENGL 256 crew working at a library table](images/crew-library.jpg) ![A past ENGL 256 crew meeting outdoors](images/crew-patio.jpg)
+
 ![A past ENGL 256 student in an interview](images/interview-1.jpg) ![A past ENGL 256 student in an interview](images/interview-3.jpg)
 
-*Photos: past ENGL 256 students. The interviews below are made up, like Jordan’s crew.*
+*Photos: past ENGL 256 crews and students. The interviews below are made up, like Jordan’s crew.*
 
 ## Sam, camera on “Fine, Really”
 Sam lit the whole apartment with two lamps and a window.

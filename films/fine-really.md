@@ -24,6 +24,25 @@ We wanted the audience to like Ana and still be annoyed with her. The question i
 ## Behind the scenes
 Our refrigerator ruined the dialogue. We recorded the lines again in a quiet study room and built the kettle sound from three recordings. My first cut had a speech explaining why Ana lied. I removed six lines, and classmates understood her better without them.
 
+## Production diary
+**March 16: the idea**
+Our first pitch was about a failed exam. The director said nothing forced anyone to act that day, so we swapped it for an eviction notice and an audition at six.
+
+**March 18: storyboard**
+We drew 24 shots and could not fit them in one afternoon. We cut to 15 by keeping the camera in the kitchen.
+
+**March 20: the shoot**
+The refrigerator buzzed under every line, and unplugging it helped less than we hoped. We kept shooting for the pictures and planned to record the voices again.
+
+**March 23: first cut**
+It ran seven minutes. Classmates understood the lie but did not believe Theo would miss the notice, so we added the shot of Ana folding it into her pocket.
+
+**March 26: sound**
+We recorded the lines again and built the kettle from three sounds. Matching new voices to moving mouths took me most of the evening.
+
+**March 29: final cut**
+Five minutes. I removed Ana’s speech about why she lied an hour before we turned it in.
+
 ## My role
 Editor and sound designer. Using the kettle as the thread (a sound that keeps coming back and stands for the problem) was my idea.
 
