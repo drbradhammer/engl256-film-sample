@@ -1,8 +1,10 @@
 Title: About
 
-![Two past ENGL 256 students laughing during an interview](images/interview-4.jpg) ![A past ENGL 256 student being interviewed](images/interview-5.jpg)
+![Lillian and Kat interview, shown as a video player](images/interview-4.jpg)
 
-*Photos: past ENGL 256 students. On your own site, use pictures of you and your crew.*
+![William interview, shown as a video player](images/interview-5.jpg)
+
+*Past ENGL 256 students. These are pictures made to look like players. On your own site, paste a YouTube link on a line by itself and a real player appears.*
 
 ## In a few lines
 Jordan Reyes is a filmmaker at UNC-Chapel Hill. Reyes makes short dramas about people who lie to protect each other. On a crew, Reyes edits and designs sound.

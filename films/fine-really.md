@@ -51,3 +51,4 @@ Editor and sound designer. Using the kettle as the thread (a sound that keeps co
 
 ## Credits
 - No outside music
+- Poster art adapted from a past ENGL 256 student poster
