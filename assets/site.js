@@ -1,7 +1,7 @@
 /* You do not need to edit this file. Edit the .md files. */
 (function () {
   'use strict';
-  var MENU = [['', 'Home'], ['films', 'Films'], ['film-statement', 'Film Statement'], ['about', 'About'], ['crew', 'Crew'], ['resume', 'Resume'], ['contact', 'Contact']];
+  var MENU = [['', 'Films'], ['film-statement', 'Film Statement'], ['about', 'About'], ['crew', 'Crew'], ['resume', 'Resume'], ['contact', 'Contact']];
   var page = document.getElementById('page');
   function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function safe(u) { u = u.trim(); return /^(https?:|mailto:|#)/i.test(u) || !/^[a-z]+:/i.test(u) ? u : '#'; }
@@ -45,20 +45,25 @@
     load('settings.md').then(function (s) {
       document.getElementById('name').innerHTML = inline(s.Name || '[Your full name], Filmmaker');
       document.getElementById('note').textContent = s.Notice || '';
-      document.getElementById('foot').innerHTML = '&copy; ' + inline(s.Name || '') ;
+      document.getElementById('foot').innerHTML = '&copy; ' + inline(s.Name || '') + (s.Footnote ? '<span class="made">' + inline(s.Footnote) + '</span>' : '');
       document.title = (s.Name || 'Filmmaker portfolio').replace(/[\[\]]/g, '');
     });
     var done = function (html) { page.innerHTML = html; window.scrollTo(0, 0); };
     var fail = function () { done('<div class="empty">This page’s file is missing. Check its name.</div>'); };
-    if (!route) return load('home.md').then(function (f) {
-      done('<div class="hero"><div><p class="sub">' + inline(f.Subline || '') + '</p><h1>' + inline(f.Headline || '') + '</h1>' + md(f.body) +
-        '<a class="btn main" href="#/' + esc(f.Featured || 'films') + '">&#9654; Watch my best film</a><a class="btn" href="#/about">Meet the filmmaker</a></div><div class="poster">' + poster(f.Poster, f.FilmTitle) + '</div></div>');
+    if (!route || route === 'films') return load('home.md').then(function (h) {
+      return Promise.all(window.FILMS.map(function (id) {
+        if ('films/' + id === h.Featured) return '';
+        return load('films/' + id + '.md').then(function (f) {
+          return '<a class="card" href="#/films/' + id + '">' + poster(f.Poster, f.Title) + '<p>' + inline(f.Title || '') + '<br><span class="sub">' + inline(f.Genre || '') + '</span></p>' + (f.Card ? '<p class="blurb">' + inline(f.Card) + '</p>' : '') + '</a>';
+        }, function () { return ''; });
+      })).then(function (cards) {
+        var f = '#/' + esc(h.Featured || 'films'), cut = (h.body || '').split(/\n(?=## )/);
+        done('<p class="sub">' + inline(h.Subline || '') + '</p><h1>' + inline(h.Headline || '') + '</h1>' +
+          '<a class="feature" href="' + f + '">' + poster(h.Poster, h.FilmTitle) + '</a>' + md(cut[0]) +
+          '<p><a class="btn main" href="' + f + '">&#9654; Watch “' + inline(h.FilmTitle || 'my best film') + '”</a><a class="btn" href="#/about">Meet the filmmaker</a></p>' +
+          md(cut.slice(1).join('\n')) + '<h2>More student films from ENGL 256</h2><div class="grid">' + cards.join('') + '</div>');
+      });
     }, fail);
-    if (route === 'films') return Promise.all(window.FILMS.map(function (id) {
-      return load('films/' + id + '.md').then(function (f) {
-        return '<a class="card" href="#/films/' + id + '">' + poster(f.Poster, f.Title) + '<p>' + inline(f.Title || '') + '<br><span class="sub">' + inline(f.Genre || '') + '</span></p>' + (f.Card ? '<p class="blurb">' + inline(f.Card) + '</p>' : '') + '</a>';
-      }, function () { return ''; });
-    })).then(function (cards) { done('<h1>Films</h1><div class="grid">' + cards.join('') + '</div>'); });
     if (top === 'films') return load(route + '.md').then(function (f) {
       done('<h1>' + inline(f.Title || '') + '</h1><p class="sub">' + inline(f.Genre || '') + '</p>' +
         (video(f.Video) || (f.Video === 'none' ? '' : '<div class="empty">Your film plays here once you paste its YouTube link after “Video:”.</div>')) +

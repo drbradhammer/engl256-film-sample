@@ -1,38 +1,34 @@
 Title: About
 
-![Lillian and Kat interview, shown as a video player](images/player-lillian-kat.jpg)
-
-![William interview, shown as a video player](images/player-william.jpg)
-
-*Past ENGL 256 students. These are pictures made to look like players. On your own site, paste a YouTube link on a line by itself and a real player appears.*
+![Our crew planning a shoot in the library](images/crew-library-player.jpg)
 
 ## In a few lines
-Jordan Reyes is a filmmaker at UNC-Chapel Hill. Reyes makes short dramas about people who lie to protect each other. On a crew, Reyes edits and designs sound.
+Jordan Reyes is an editor and sound designer studying Media and Journalism at UNC-Chapel Hill. He makes short dramas about families and close friends, usually set in places he can record at length: dorm rooms, campus paths, late-night workplaces. His dialogue short "Fine, Really" follows a student who suspects he is being followed and the friend who already knows why.
 
 ## What got me into this
-In a practice exercise I moved the sound of a door four seconds earlier, so it played while a character was still telling a joke. The joke turned into a threat. I had not touched the picture. I replayed it about twenty times. Until then I had thought of sound as something added at the end to make a film clean. Now I plan the sounds before the shots, and I keep a list of the ones I hear during the day that I might use.
+In an early editing exercise I moved the sound of a closing door four seconds earlier, so that it landed while a character was still telling a joke. The joke suddenly felt like the last thing said before someone walked out. I had not changed a single frame. Since then I have planned a scene's sound before its shot list, and I keep a running file of recordings I might use.
 
 ## How I watch movies now
-I count threads. When a song or an object shows up a second time, I start waiting for the third, because it usually tells me where the film is going. It has ruined a few surprises for my friends. It has also made me slower: I rewatch opening scenes to see what was planted there, because a good film often shows you its ending in the first five minutes and you only notice the second time.
+I track what repeats. When a song, an object or a color returns a second time, I start waiting for the third, because that is usually where the film turns. I also rewatch opening scenes. A well-built film often plants its ending in the first five minutes, and the second viewing shows how.
 
 ## How I work with a crew
-I edit, mix sound and keep the schedule. On one shoot our only clean recording of a key line was ruined, so I rebuilt the moment around the other actor listening. When we disagree about a cut, I make both versions and we watch them. The person who loses the argument picks which scene we show first to classmates, so nobody has to pretend to agree. I also ask actors to say what they think the scene is about before we shoot. Twice their answer was better than what was on the page, and we changed the script that afternoon.
+I edit, record sound and keep the production schedule. When our only clean take of a key line was ruined by wind, I recut the moment to stay on the actor who was listening, and it played better than the original. When two of us disagree about a cut, I export both versions and we watch them side by side before anyone argues.
 
-## What I am still bad at
-Lighting. My night scenes look muddy. I now test one lamp at a time the day before a shoot. I also talk too much on set. When a take goes wrong I explain the whole theory of the scene, and the actors glaze over. I am practicing giving one direction at a time, with a verb: stall, hide, plead.
+## What I am still working on
+Lighting at night. In my first exterior tests, faces disappeared into the background. I now scout each location after sunset the day before and set one lamp at a time. I am also learning to give actors a single playable direction, such as "stall" or "change the subject," instead of explaining the theme of the scene.
 
 ## Three films I learned from
-- “Lady Bird” (2017), Greta Gerwig: love can sound like an argument.
-- “Uncut Gems” (2019), Josh and Benny Safdie: standing close to a bad decision is frightening.
-- “A Quiet Place” (2018), John Krasinski: a film can make you afraid of a floorboard.
+- **"Lady Bird"** (2017), directed by Greta Gerwig. An argument can be the way two people show they are attached to each other.
+- **"Uncut Gems"** (2019), directed by Josh and Benny Safdie. A close, crowded frame makes a bad decision feel physical.
+- **"A Quiet Place"** (2018), directed by John Krasinski. Once the audience knows what a sound can cost, a creaking floorboard is enough.
 
 ## Two quotes I work by
-“For me, the movies are like a machine that generates empathy.” ([Roger Ebert, critic](https://www.rogerebert.com/empathy/video-roger-ebert-on-empathy)). This is why I do not write villains. In “Fine, Really” you have to understand Ana before you can be angry with her.
+"For me, the movies are like a machine that generates empathy." ([Roger Ebert, film critic](https://www.rogerebert.com/empathy/video-roger-ebert-on-empathy)) It is why my films have no villains. The audience has to understand Ana before it can be angry with her.
 
-An ideal cut “is true to the emotion of the moment.” ([Walter Murch, editor](https://cloud.wikis.utexas.edu/wiki/spaces/rtf318/pages/80022510/Murch+s+Rule+of+Six)). In my best take of Ana the camera strap jumps from one shoulder to the other between shots. I kept it, because her face was right.
+An ideal cut "is true to the emotion of the moment." ([Walter Murch, film editor](https://cloud.wikis.utexas.edu/wiki/spaces/rtf318/pages/80022510/Murch+s+Rule+of+Six)) In my favorite take of Ana, her camera strap jumps from one shoulder to the other between shots. I kept it, because her expression was right.
 
 ## Outside film
-I work weekend shifts at a coffee counter, a good place to hear people be polite and mean something else. A regular once told me three times that the wrong drink was no problem at all. I have used that rhythm in two scripts. The job has also taught me to watch hands, which usually give a person away before anything they say.
+I work weekend shifts at a coffee shop on Franklin Street, where I hear people stay polite while meaning something else. A regular once told me three times that getting the wrong drink was no problem at all. That rhythm has since appeared in two of my scripts.
 
 ## My Story
 > The 2-minute “about me” film plays here, with its own music and voice.

@@ -1,11 +1,11 @@
 Title: Gimghoul or Nothing
 Genre: Mystery drama by past ENGL 256 students
-Card: A lonely first-year goes looking for the secret society in the castle behind campus.
+Card: A lonely first-year investigates the secret society tied to a castle at the edge of campus.
 Poster: images/poster-gimghoul-2.jpg
 Video: none
 
 ## Logline
-A first-year who cannot find where he belongs goes after a campus secret society, and may be getting used by the people who let him in.
+A first-year desperate to belong investigates a campus secret society, without asking why his new partner is so eager to help.
 
 ## Synopsis
 Camden has not made a single real friend at UNC. Then he sees a video about the Gimghoul, a secret society linked to a castle at the edge of campus. He tracks down Nick, who made it, and they start digging together. For the first time Camden has a partner and a purpose, which makes him easy to lead.

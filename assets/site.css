@@ -26,3 +26,5 @@ main p img{display:inline-block;max-width:310px;margin:0 8px 8px 0;vertical-alig
 #note:not(:empty){background:var(--gold);color:#14182a;padding:7px 5vw;text-align:center;font-size:15px}
 footer{color:var(--soft);font-size:14px;text-align:center;padding:24px}
 @media (max-width:700px){.hero{flex-direction:column}.hero .poster{flex:none;max-width:320px}nav a{margin:0 14px 0 0}h1{font-size:30px}}
+
+.feature{display:block;margin:18px 0}.feature img,.feature .ph{display:block;width:100%;height:auto}footer .made{display:block;margin-top:4px}
